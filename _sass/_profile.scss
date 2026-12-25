@@ -1,4 +1,5 @@
-.page-me {
+.page-me,
+.page-christmas-2026 {
 	background:
 		linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
 		linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
@@ -875,12 +876,119 @@
 		gap: 5px 14px;
 		justify-content: flex-end;
 	}
+
+	.holiday-section {
+		align-items: center;
+		background:
+			radial-gradient(circle at 85% 20%, rgba(239, 179, 30, 0.14), transparent 52%),
+			#f9f5eb;
+		border-bottom: 1px solid #d4d0c7;
+		display: grid;
+		gap: clamp(28px, 5vw, 64px);
+		grid-template-columns: minmax(0, 1fr) 310px;
+
+		h2 {
+			margin: 8px 0 22px;
+		}
+	}
+
+	.holiday-eyebrow {
+		color: #8b6516;
+		font: 800 11px/1.4 "Courier New", monospace;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+	}
+
+	.holiday-letter {
+		border-left: 3px solid #cfa238;
+		color: #2f2a24;
+		display: flex;
+		flex-direction: column;
+		font-family: Georgia, "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+		font-size: 16px;
+		gap: 14px;
+		line-height: 1.72;
+		max-width: 600px;
+		padding: 4px 0 4px 20px;
+	}
+
+	.holiday-salutation {
+		color: #171717;
+		font-size: 18px;
+		font-weight: 600;
+	}
+
+	.holiday-cjk {
+		color: #7c5612;
+		font-size: 17px;
+		letter-spacing: 0.06em;
+	}
+
+	.holiday-signoff {
+		color: #5b5143;
+		font-family: "Courier New", monospace;
+		font-size: 12px;
+		font-weight: 700;
+		margin-top: 2px;
+	}
+
+	.holiday-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+		margin-top: 26px;
+	}
+
+	.holiday-figure {
+		margin: 0;
+
+		figcaption {
+			color: #6b6151;
+			font-family: "Courier New", monospace;
+			font-size: 11px;
+			margin-top: 12px;
+			text-align: center;
+		}
+	}
+
+	.holiday-card-frame {
+		background: #d7d2c6;
+		border: 2px solid;
+		border-color: #ffffff #141414 #141414 #ffffff;
+		box-shadow: 9px 9px 0 rgba(0, 0, 0, 0.14);
+		cursor: pointer;
+		padding: 7px;
+		transition: transform 180ms ease, box-shadow 180ms ease;
+
+		&:hover,
+		&:focus-visible {
+			box-shadow: 11px 11px 0 rgba(0, 0, 0, 0.18);
+			outline: 2px solid var(--blue);
+			outline-offset: 2px;
+			transform: translateY(-2px);
+		}
+
+		img {
+			border: 1px solid #4f4b43;
+			display: block;
+			height: auto;
+			width: 100%;
+		}
+
+		img[hidden] {
+			display: none;
+		}
+	}
 }
 
 @media only screen and (max-width: 900px) {
 	.research-profile {
 		.profile-hero {
 			grid-template-columns: minmax(0, 1fr) 240px;
+		}
+
+		.holiday-section {
+			grid-template-columns: minmax(0, 1fr) 250px;
 		}
 
 		.portrait-frame {
@@ -898,7 +1006,8 @@
 }
 
 @media only screen and (max-width: 700px) {
-	.page-me {
+	.page-me,
+	.page-christmas-2026 {
 		.wrapper,
 		.content {
 			width: calc(100% - 18px);
@@ -1002,7 +1111,8 @@
 			grid-template-columns: 1fr;
 		}
 
-		.personal-section {
+		.personal-section,
+		.holiday-section {
 			grid-template-columns: 1fr;
 		}
 
@@ -1368,6 +1478,93 @@
 			text-transform: uppercase;
 		}
 	}
+
+	&.holiday-case {
+		background:
+			radial-gradient(circle at 82% 14%, rgba(239, 179, 30, 0.14), transparent 46%),
+			#f9f5eb;
+
+		.case-eyebrow {
+			color: #8b6516;
+		}
+
+		.case-actions {
+			margin: 32px 0 0;
+		}
+	}
+
+	.holiday-letter-case {
+		border-left: 3px solid #cfa238;
+		color: #2f2a24;
+		display: flex;
+		flex-direction: column;
+		font-family: Georgia, "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+		font-size: 17px;
+		gap: 14px;
+		line-height: 1.75;
+		margin: 26px 0 38px;
+		max-width: 720px;
+		padding: 6px 0 6px 22px;
+
+		p {
+			margin: 0;
+		}
+
+		.holiday-salutation {
+			color: #171717;
+			font-size: 19px;
+			font-weight: 600;
+		}
+
+		.holiday-cjk {
+			color: #7c5612;
+			font-size: 18px;
+			letter-spacing: 0.06em;
+		}
+
+		.holiday-signoff {
+			color: #5b5143;
+			font-family: "Courier New", monospace;
+			font-size: 12px;
+			font-weight: 700;
+			margin-top: 4px;
+		}
+	}
+
+	.holiday-spread {
+		display: grid;
+		gap: 24px;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		max-width: 960px;
+
+		figure {
+			background: #d7d2c6;
+			border: 2px solid;
+			border-color: #ffffff #141414 #141414 #ffffff;
+			box-shadow: 7px 7px 0 rgba(0, 0, 0, 0.12);
+			margin: 0;
+			padding: 8px;
+		}
+
+		a {
+			display: block;
+			margin: 0;
+		}
+
+		img {
+			border: 1px solid #4f4b43;
+			display: block;
+			height: auto;
+			width: 100%;
+		}
+
+		figcaption {
+			color: #5f5648;
+			font: 700 10px/1.45 "Courier New", monospace;
+			padding: 10px 4px 2px;
+			text-transform: uppercase;
+		}
+	}
 }
 
 @media only screen and (max-width: 700px) {
@@ -1382,7 +1579,8 @@
 		}
 
 		.case-project-grid,
-		.case-media-grid {
+		.case-media-grid,
+		.holiday-spread {
 			grid-template-columns: 1fr;
 		}
 

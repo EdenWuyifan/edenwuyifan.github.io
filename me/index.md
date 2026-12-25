@@ -12,6 +12,7 @@ hide_donate: true
     <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
     <a href="#personal">Personal</a>
+    <a href="#holiday-card">Christmas 2026</a>
   </nav>
 
   <header class="profile-hero">
@@ -46,6 +47,31 @@ hide_donate: true
     </div>
     <span class="now-date">JUL 2026</span>
   </aside>
+
+  <section id="holiday-card" class="profile-section holiday-section" aria-label="Christmas 2026 greeting card">
+    <div class="holiday-copy">
+      <p class="holiday-eyebrow">DEC 25, 2026 · GRAZ, AUSTRIA · SEASON’S GREETINGS</p>
+      <h2>Merry Christmas &amp; a Bright 2027</h2>
+      <div class="holiday-letter">
+        <p class="holiday-salutation">Dear friends and colleagues,</p>
+        <p>This December marks my first winter in Graz — trading late nights in New York and Shanghai for snowy rooftops, warm coffee, and quiet golden evenings.</p>
+        <p class="holiday-cjk">愿这个冬天有咖啡与暖阳。</p>
+        <p>Wishing you a peaceful Christmas and a bright 2027.</p>
+        <p class="holiday-signoff">— Eden (Yifan) Wu · Graz, Dec 2026</p>
+      </div>
+      <div class="holiday-actions">
+        <button type="button" class="win-button primary" data-holiday-toggle aria-pressed="false">View inside card</button>
+        <a class="win-button" href="/20261225/christmas-2026">Open full card view</a>
+      </div>
+    </div>
+    <figure class="holiday-figure">
+      <div class="holiday-card-frame" data-holiday-card role="button" tabindex="0" aria-label="Flip between front cover and inside card">
+        <img src="/assets/img/holiday/eden-christmas-2026-front-tree.png" alt="Christmas 2026 greeting card front cover — Klimt-inspired golden winter tree bridging Mount Tai and alpine snow" data-holiday-face="front">
+        <img src="/assets/img/holiday/eden-christmas-2026-inside.png" alt="Christmas 2026 greeting card inside stationery note" data-holiday-face="inside" hidden>
+      </div>
+      <figcaption data-holiday-caption>Front cover · Click card to flip</figcaption>
+    </figure>
+  </section>
 
   <section id="research" class="profile-section">
     <div class="section-heading">
@@ -290,7 +316,7 @@ hide_donate: true
   </section>
 
   <footer class="profile-footer">
-    <p>Last updated July 2026 · Built with Jekyll, still happily running Windows 95.</p>
+    <p>Last updated December 2026 · Built with Jekyll, still happily running Windows 95.</p>
     <div class="footer-emails">
       <a href="mailto:verkho404@gmail.com">verkho404@gmail.com</a>
       <a href="mailto:wu@tugraz.at">wu@tugraz.at</a>

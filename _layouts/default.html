@@ -9,6 +9,9 @@
 	<meta property="og:description" content="{{ page.description | default: site.description }}">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="{{ page.url | absolute_url }}">
+	{% if page.image %}
+	<meta property="og:image" content="{{ page.image | absolute_url }}">
+	{% endif %}
 	<link rel="stylesheet" href="/assets/css/atom-one-light.css">
     {% if page.title or page.title == 'me' %}
         <title>{{ page.window_title | default: page.title }}</title>
